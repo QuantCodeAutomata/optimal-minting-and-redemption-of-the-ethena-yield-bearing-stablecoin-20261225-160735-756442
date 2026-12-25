@@ -1,0 +1,27 @@
+{
+  "max_relative_difference": 4.054358368018565e-14,
+  "methods_agree": true,
+  "block1_fixed_point_iterations": 8,
+  "max_equation_residual": 3.552713678800501e-15,
+  "alpha_8": -0.008071311318689767,
+  "spread_across_nu": {
+    "delta_0": {
+      "gamma_n": 0.0,
+      "gamma_d": 0.0,
+      "gamma_z": 0.0,
+      "gamma_0": 1.0003598308726993
+    },
+    "delta_0.5": {
+      "gamma_n": 0.0,
+      "gamma_d": 0.0,
+      "gamma_z": 0.0,
+      "gamma_0": 1.0004280571862312
+    }
+  },
+  "uncrowded_gains": {
+    "gamma_n": -14.117013877904483,
+    "gamma_d": 185.45534183266818,
+    "gamma_z": 14.116850329028717,
+    "gamma_0": 2.679880900860567
+  }
+}

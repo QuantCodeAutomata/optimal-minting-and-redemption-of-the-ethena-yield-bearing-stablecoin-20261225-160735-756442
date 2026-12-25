@@ -1,0 +1,40 @@
+{
+  "single_path_seed": 42,
+  "monte_carlo_seed": 2026,
+  "statistics": {
+    "n_replications": 100,
+    "mean": 0.04638358396393115,
+    "std": 0.007576935396787034,
+    "min": 0.03144604450663639,
+    "max": 0.06465855927240047,
+    "n_positive": 100
+  },
+  "standard_error_of_mean": 0.0007576935396787033,
+  "diagnostics": {
+    "time_to_close_gap": 0.14019,
+    "rms_tracking_error_after_close": 0.9304215904521888,
+    "max_abs_tracking_error_after_close": 3.3990102581412884,
+    "rms_basis_minus_uncontrolled": 0.0005271745684819738,
+    "mean_within_path_std_basis": 0.006059362142798233,
+    "mean_basis": 0.0066702597562163035,
+    "mean_uncontrolled_basis": 0.007132175314831382,
+    "mean_crowded_level": 0.00499880781131749
+  },
+  "pnl_decomposition": {
+    "staking_yield": 0.03949250035535197,
+    "funding_carry": 0.01967097565108918,
+    "basis_reversion_level": -0.019746250177675985,
+    "crowding_mark_to_market": 0.009878646074149152,
+    "permanent_impact": 0.0010686264625737363,
+    "temporary_impact_cost": -0.00452852735520915,
+    "basis_noise": 0.0005476129536522277
+  },
+  "post_update_position_statistics": {
+    "n_replications": 100,
+    "mean": 0.04638222149365493,
+    "std": 0.007577005656330182,
+    "min": 0.031444510652861,
+    "max": 0.06465755272117796,
+    "n_positive": 100
+  }
+}

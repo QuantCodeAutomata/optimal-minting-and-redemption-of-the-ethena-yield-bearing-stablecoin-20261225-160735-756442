@@ -1,0 +1,5 @@
+metric,paper,computed,relative_difference,verdict
+mean_X_T_over_SN_T,0.046,0.04638358396393115,0.008338781824590217,reproduced
+std_X_T_over_SN_T,0.008,0.007576935396787034,-0.05288307540162081,reproduced
+positive_replications,100.0,100.0,0.0,reproduced
+crowded_level_m_minus_beta_N,0.0055,0.00499880781131749,-0.09112585248772907,reproduced
